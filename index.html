@@ -7,7 +7,7 @@
     <title>Tina Vale</title>
     <meta
         name="description"
-        content="Official website of Tina. Discover Cyber Psycho, Neon Nightmare and Tina’s other cyberpunk albums, music videos, photos and news."
+        content="Official website of Tina Vale. Discover Liber Daemonicus, Cyber Psycho, Neon Nightmare and more music, videos, photos and news."
     >
 
     <link rel="icon" href="assets/images/favicon.png" type="image/png">
@@ -18,7 +18,7 @@
     <meta property="og:title" content="Tina ">
     <meta
         property="og:description"
-        content="Enter Tina's cyberpunk universe and discover Cyber Psycho and Neon Nightmare."
+        content="Discover Liber Daemonicus by Undead Orb / VeeNaDev featuring Tina Vale, alongside Tina's cyberpunk albums."
     >
     <meta property="og:image" content="assets/images/social-preview.jpg">
     <meta property="og:url" content="https://example.com">
@@ -181,6 +181,75 @@
             <div class="album-section__inner">
                 <figure class="album-cover">
                     <img
+                        src="assets/images/LiberDaemonicus_Cover.jpg"
+                        alt="Liber Daemonicus album cover"
+                        width="800"
+                        height="800"
+                    >
+                </figure>
+
+                <div class="album-details">
+                    <p class="eyebrow">New album — Undead Orb / VeeNaDev</p>
+                    <h2 id="album-title">Liber Daemonicus</h2>
+                    <p class="album-details__status">Out now</p>
+
+                    <p class="album-details__description">
+                        Descend into an infernal grimoire of thirteen entities. Liber Daemonicus
+                        is an Infernal Symphonic Deathstep concept album by Undead Orb / VeeNaDev,
+                        blending crushing bass, orchestral darkness, church organs and liturgical
+                        choirs, with guest vocals by Tina Vale on selected tracks.
+                    </p>
+
+                    <!-- Four public audio tracks: replace the MP3 files in assets/audio. -->
+                    <ol class="track-list" aria-label="Featured Liber Daemonicus tracks">
+                        <li class="track" data-track-id="liber-daemonicus-samael">
+                            <button class="track__play" type="button" aria-label="Play Samael">Play</button>
+                            <span class="track__number">01.</span>
+                            <span class="track__title">Samael</span>
+                            <time class="track__duration">--:--</time>
+                            <audio preload="none"><source src="assets/audio/samael.mp3" type="audio/mpeg"></audio>
+                        </li>
+                        <li class="track" data-track-id="liber-daemonicus-naamah">
+                            <button class="track__play" type="button" aria-label="Play Naamah">Play</button>
+                            <span class="track__number">02.</span>
+                            <span class="track__title">Naamah</span>
+                            <time class="track__duration">--:--</time>
+                            <audio preload="none"><source src="assets/audio/naamah.mp3" type="audio/mpeg"></audio>
+                        </li>
+                        <li class="track" data-track-id="liber-daemonicus-murmur">
+                            <button class="track__play" type="button" aria-label="Play Murmur">Play</button>
+                            <span class="track__number">03.</span>
+                            <span class="track__title">Murmur</span>
+                            <time class="track__duration">--:--</time>
+                            <audio preload="none"><source src="assets/audio/murmur.mp3" type="audio/mpeg"></audio>
+                        </li>
+                        <li class="track" data-track-id="liber-daemonicus-beelzebub">
+                            <button class="track__play" type="button" aria-label="Play Beelzebub">Play</button>
+                            <span class="track__number">04.</span>
+                            <span class="track__title">Beelzebub</span>
+                            <time class="track__duration">--:--</time>
+                            <audio preload="none"><source src="assets/audio/beelzebub.mp3" type="audio/mpeg"></audio>
+                        </li>
+                    </ol>
+                </div>
+
+                <aside class="purchase-card" id="store" aria-labelledby="liber-daemonicus-store-title">
+                    <h3 id="liber-daemonicus-store-title">Get Liber Daemonicus</h3>
+                    <p class="purchase-card__price"><span class="visually-hidden">Price:</span>$15.00</p>
+                    <p>Full digital album - 13 tracks<br>High-quality MP3 files<br>Cover artwork</p>
+                    <p>Purchase the full album on Patreon.</p>
+                    <a class="button button--primary purchase-button"
+                        href="https://www.patreon.com/Tina_Vale"
+                        target="_blank" rel="noopener noreferrer"
+                        aria-label="Buy Liber Daemonicus on Patreon (opens in a new tab)">Buy on Patreon</a>
+                </aside>
+            </div>
+        </section>
+
+        <section class="album-section discography-album" aria-labelledby="cyber-psycho-title">
+            <div class="album-section__inner">
+                <figure class="album-cover">
+                    <img
                         src="assets/images/CyberPsycho_Cover.jpg"
                         alt="Cyber Psycho album cover by Tina"
                         width="800"
@@ -189,9 +258,9 @@
                 </figure>
 
                 <div class="album-details">
-                    <p class="eyebrow">New album</p>
-                    <h2 id="album-title">Cyber Psycho</h2>
-                    <p class="album-details__status">Current release</p>
+                    <p class="eyebrow">Previous album</p>
+                    <h2 id="cyber-psycho-title">Cyber Psycho</h2>
+                    <p class="album-details__status">Out now</p>
 
                     <p class="album-details__description">
                         Enter the darker side of the cyberpunk universe. Cyber Psycho
@@ -233,6 +302,7 @@
 
                 <aside class="purchase-card" aria-labelledby="cyber-psycho-store-title">
                     <h3 id="cyber-psycho-store-title">Get Cyber Psycho</h3>
+                    <p class="purchase-card__price"><span class="visually-hidden">Price:</span>$10.00</p>
                     <p>Full digital album - 9 tracks<br>High-quality MP3 files<br>Cover artwork</p>
                     <p>Purchase the full album on Patreon.</p>
                     <a class="button button--primary purchase-button"
@@ -299,6 +369,7 @@
 
                 <aside class="purchase-card" aria-labelledby="neon-nightmare-store-title">
                     <h3 id="neon-nightmare-store-title">Get Neon Nightmare</h3>
+                    <p class="purchase-card__price"><span class="visually-hidden">Price:</span>$10.00</p>
                     <p>Full digital album - 10 tracks<br>High-quality MP3 files<br>Cover artwork</p>
                     <p>Purchase the full album on Patreon.</p>
                     <a class="button button--primary purchase-button"
@@ -361,8 +432,9 @@
                     </ol>
                 </div>
 
-                <aside class="purchase-card" id="store" aria-labelledby="neon-outlaws-store-title">
+                <aside class="purchase-card" aria-labelledby="neon-outlaws-store-title">
                     <h3 id="neon-outlaws-store-title">Get Neon Outlaws</h3>
+                    <p class="purchase-card__price"><span class="visually-hidden">Price:</span>$10.00</p>
                     <p>Full digital album - 11 tracks<br>High-quality MP3 files<br>Cover artwork</p>
                     <p>Purchase the full album on Patreon.</p>
                     <a class="button button--primary purchase-button"
@@ -428,6 +500,7 @@
 
                 <aside class="purchase-card" aria-labelledby="cyber-dreams-store-title">
                     <h3 id="cyber-dreams-store-title">Get Cyber Dreams</h3>
+                    <p class="purchase-card__price"><span class="visually-hidden">Price:</span>$10.00</p>
                     <p>Full digital album - 9 tracks<br>High-quality MP3 files<br>Cover artwork</p>
                     <p>Purchase the full album on Patreon.</p>
                     <a class="button button--primary purchase-button"
@@ -543,6 +616,18 @@
             </div>
 
             <div class="news-grid">
+                <article class="news-card">
+                    <button class="news-card__trigger news-trigger" type="button"
+                        data-news-target="liber-daemonicus" aria-haspopup="dialog" aria-controls="news-modal">
+                        <img src="assets/images/LiberDaemonicus_Cover.jpg" alt="" width="900" height="600" loading="lazy">
+                        <div class="news-card__content">
+                            <time datetime="2026-12-29">December 29, 2026</time>
+                            <h3>Liber Daemonicus is now on Patreon</h3>
+                            <p>Discover the new infernal deathstep album by Undead Orb / VeeNaDev, featuring guest vocals by Tina Vale.</p>
+                        </div>
+                    </button>
+                </article>
+
                 <article class="news-card">
                     <button
                         class="news-card__trigger news-trigger"
@@ -818,6 +903,23 @@
                 </header>
 
                 <div class="news-modal__content">
+                    <article class="news-modal__article" data-news-article="liber-daemonicus" hidden>
+                        <figure class="news-modal__media">
+                            <img src="assets/images/LiberDaemonicus_Cover.jpg" alt="Liber Daemonicus album cover"
+                                width="900" height="900" loading="lazy">
+                        </figure>
+                        <div class="news-modal__copy">
+                            <time datetime="2026-12-29">December 29, 2026</time>
+                            <h3>Liber Daemonicus is now on Patreon</h3>
+                            <p>Thirteen infernal entities, thirteen musical identities. Liber Daemonicus
+                                combines symphonic deathstep, cinematic horror and ritual atmospheres,
+                                with guest vocals by Tina Vale on selected tracks.</p>
+                            <p>Listen to four featured tracks in the music section and discover the complete album on Patreon.</p>
+                            <a class="button button--secondary" href="https://www.patreon.com/Tina_Vale"
+                                target="_blank" rel="noopener noreferrer">Discover on Patreon</a>
+                        </div>
+                    </article>
+
                     <article class="news-modal__article" data-news-article="neon-nightmare" hidden>
                         <figure class="news-modal__media">
                             <img
